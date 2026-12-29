@@ -1,0 +1,6 @@
+mestnoe*
+kopii/
+__pycache__/
+*.tmp
+*.bak*
+.DS_Store

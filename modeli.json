@@ -1,0 +1,47 @@
+{
+  "svereno": "2026-12-29",
+  "goden_do": "2027-01-29",
+  "istochniki": {
+    "ceny": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "imena": "https://code.claude.com/docs/en/model-config",
+    "sovet_po_vyboru": "https://claude.com/blog/claude-model-and-effort-level-in-claude-code"
+  },
+  "poyasnenie": "Цены в $ за 1 млн токенов. Это мерка для сравнения моделей: на подписке деньги за каждый токен не списываются, расходуется лимит. chtenie_kesha — повторное чтение, zapis_5m и zapis_1h — запись в кэш.",
+  "modeli": {
+    "haiku": {
+      "versiya": "Haiku 5.5",
+      "vhod": 0.1,
+      "zapis_5m": 0.125,
+      "zapis_1h": 0.2,
+      "chtenie_kesha": 0.01,
+      "vyhod": 0.5,
+      "dlinnyj_ot": 100000,
+      "dlinnyj_mnozhitel": 5.0
+    },
+    "sonnet": {
+      "versiya": "Sonnet 5.6",
+      "vhod": 2.0,
+      "zapis_5m": 2.5,
+      "zapis_1h": 4.0,
+      "chtenie_kesha": 0.1,
+      "vyhod": 10.0
+    },
+    "opus": {
+      "versiya": "Opus 5.6",
+      "vhod": 4.0,
+      "zapis_5m": 5.0,
+      "zapis_1h": 8.0,
+      "chtenie_kesha": 0.2,
+      "vyhod": 20.0
+    },
+    "fable": {
+      "versiya": "Fable 5.2",
+      "vhod": 8.0,
+      "zapis_5m": 10.0,
+      "zapis_1h": 16.0,
+      "chtenie_kesha": 0.2,
+      "vyhod": 40.0
+    }
+  },
+  "peremerit": []
+}
